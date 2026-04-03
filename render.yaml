@@ -1,0 +1,17 @@
+services:
+  - type: worker
+    name: yuupon-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: CLAUDE_API_KEY
+        sync: false
+      - key: CH_YUUPON09
+        value: "1489426872453566524"
+      - key: CH_SUUHINONANA
+        value: "1489427013080187001"
+      - key: CH_CHEERMIND
+        value: "1489426933765898322"
